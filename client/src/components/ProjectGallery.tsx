@@ -43,14 +43,7 @@ const projects: Project[] = [
     description: 'Fabricación y soldadura de estribo para vehículo. Trabajo de precisión con acabado profesional.',
     techniques: ['MIG/MAG', 'Electrodo']
   },
-  {
-    id: 'pala',
-    title: 'Reparación de Pala',
-    category: 'Restauración y Reparación',
-    images: ['/images/pala-antes.jpg', '/images/pala-durante.jpg', '/images/pala-despues.jpg'],
-    description: 'Proceso completo de reparación de pala: antes, durante y después. Restauración estructural con soldadura de precisión.',
-    techniques: ['Electrodo', 'MIG/MAG']
-  },
+
   {
     id: 'rejilla',
     title: 'Rejilla Metálica',
