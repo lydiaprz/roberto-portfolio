@@ -15,7 +15,7 @@ const projects: Project[] = [
     id: 'cordones',
     title: 'Cordones de Soldadura',
     category: 'Técnica Fundamental',
-    images: ['/images/cordon 1.jpg', '/images/cordon 2.jpg', '/images/cordon 3.jpg'],
+    images: ['/images/cordon-1.jpg', '/images/cordon-2.jpg', '/images/cordon-3.jpg'],
     description: 'Demostración de técnica de cordones rectos con acabado profesional. Precisión en la deposición de material.',
     techniques: ['MIG/MAG', 'Electrodo']
   },
@@ -23,7 +23,7 @@ const projects: Project[] = [
     id: 'cordones-placas',
     title: 'Cordones en Placas',
     category: 'Aplicación Industrial',
-    images: ['/images/cordon placas 1.jpg', '/images/cordon placas 2.jpg'],
+    images: ['/images/cordon-placas-1.jpg', '/images/cordon-placas-2.jpg'],
     description: 'Soldadura de cordones en placas metálicas con diferentes espesores y posiciones.',
     techniques: ['MIG/MAG', 'TIG']
   },
@@ -31,7 +31,7 @@ const projects: Project[] = [
     id: 'cordones-tacos',
     title: 'Cordones en Tacos',
     category: 'Soldadura Estructural',
-    images: ['/images/cordon tacos 1.jpg', '/images/cordon tacos 2.jpg', '/images/cordon tacos 3.jpg', '/images/cordon tacos 4.jpg', '/images/cordon tacos 5.jpg'],
+    images: ['/images/cordon-tacos-1.jpg', '/images/cordon-tacos-2.jpg', '/images/cordon-tacos-3.jpg', '/images/cordon-tacos-4.jpg', '/images/cordon-tacos-5.jpg'],
     description: 'Soldadura de cordones en tacos de acero. Trabajo de precisión con control de temperatura.',
     techniques: ['Electrodo', 'MIG/MAG']
   },
@@ -39,7 +39,7 @@ const projects: Project[] = [
     id: 'estribera',
     title: 'Estribera de Vehículo',
     category: 'Fabricación Mecánica',
-    images: ['/images/estribera 1.jpg', '/images/estribera 2.jpg'],
+    images: ['/images/estribera-1.jpg', '/images/estribera-2.jpg'],
     description: 'Fabricación y soldadura de estribo para vehículo. Trabajo de precisión con acabado profesional.',
     techniques: ['MIG/MAG', 'Electrodo']
   },
@@ -47,7 +47,7 @@ const projects: Project[] = [
     id: 'pala',
     title: 'Reparación de Pala',
     category: 'Restauración y Reparación',
-    images: ['/images/pala antes.jpg', '/images/pala durante.jpg', '/images/pala despues.jpg'],
+    images: ['/images/pala-antes.jpg', '/images/pala-durante.jpg', '/images/pala-despues.jpg'],
     description: 'Proceso completo de reparación de pala: antes, durante y después. Restauración estructural con soldadura de precisión.',
     techniques: ['Electrodo', 'MIG/MAG']
   },
@@ -55,7 +55,7 @@ const projects: Project[] = [
     id: 'rejilla',
     title: 'Rejilla Metálica',
     category: 'Fabricación a Medida',
-    images: ['/images/rejilla 1.jpg', '/images/rejilla 2.jpg', '/images/rejilla 3.jpg'],
+    images: ['/images/rejilla-1.jpg', '/images/rejilla-2.jpg', '/images/rejilla-3.jpg'],
     description: 'Fabricación de rejilla metálica con soldadura de precisión. Trabajo de detalle con acabado profesional.',
     techniques: ['MIG/MAG', 'TIG']
   },
@@ -63,7 +63,7 @@ const projects: Project[] = [
     id: 'tacos',
     title: 'Tacos de Acero',
     category: 'Soldadura Industrial',
-    images: ['/images/tacos 1.jpg', '/images/tacos 2.jpg'],
+    images: ['/images/tacos-1.jpg', '/images/tacos-2.jpg'],
     description: 'Soldadura de tacos de acero con control de calidad. Trabajo estructural de alta precisión.',
     techniques: ['Electrodo', 'MIG/MAG']
   },
@@ -71,7 +71,7 @@ const projects: Project[] = [
     id: 'coche',
     title: 'Trabajo Automotriz',
     category: 'Sector Automotriz',
-    images: ['/images/coche miguel angel.jpg'],
+    images: ['/images/coche-miguel-angel.jpg'],
     description: 'Trabajo de soldadura en sector automotriz. Precisión y acabado profesional en componentes de vehículos.',
     techniques: ['MIG/MAG', 'TIG']
   }
