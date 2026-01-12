@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Download } from 'lucide-react';
+import { Mail, Phone, MapPin, Download, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import ProjectGallery from '@/components/ProjectGallery';
 
@@ -306,6 +306,19 @@ export default function Home() {
                 <div>
                   <p className="text-sm text-foreground/60">Email</p>
                   <p className="text-lg font-semibold text-foreground break-all">rvelorodriguez@gmail.com</p>
+                </div>
+              </a>
+
+              <a
+                href="https://wa.me/34643661975?text=Hola%20Roberto%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20tus%20servicios%20de%20soldadura" target="_blank" rel="noopener noreferrer"
+                className="flex items-start gap-4 p-6 bg-gray-50 rounded-lg hover:bg-accent/5 transition-colors group"
+              >
+                <div className="p-3 bg-accent/10 rounded-lg group-hover:bg-accent/20 transition-colors">
+                  <MessageCircle className="w-6 h-6 text-accent" />
+                </div>
+                <div>
+                  <p className="text-sm text-foreground/60">WhatsApp</p>
+                  <p className="text-lg font-semibold text-foreground">643 661 975</p>
                 </div>
               </a>
 
