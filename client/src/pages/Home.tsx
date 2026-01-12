@@ -297,7 +297,7 @@ export default function Home() {
               </a>
 
               <a
-                href="mailto:rvelorodriguez@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=rvelorodriguez@gmail.com&su=Consulta%20sobre%20servicios%20de%20soldadura" target="_blank" rel="noopener noreferrer"
                 className="flex items-start gap-4 p-6 bg-gray-50 rounded-lg hover:bg-accent/5 transition-colors group"
               >
                 <div className="p-3 bg-accent/10 rounded-lg group-hover:bg-accent/20 transition-colors">
