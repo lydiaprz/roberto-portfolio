@@ -53,19 +53,20 @@ export default function Home() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                <Button
-                  className="bg-accent hover:bg-accent/90 text-white font-semibold"
-                  onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                <a
+                  href="mailto:rvelorodriguez@gmail.com?subject=Consulta%20sobre%20servicios%20de%20soldadura"
+                  className="inline-flex items-center justify-center px-6 py-3 bg-accent hover:bg-accent/90 text-white font-semibold rounded-lg transition-colors"
                 >
                   Contactar
-                </Button>
-                <Button
-                  variant="outline"
-                  className="border-accent text-accent hover:bg-accent/10"
+                </a>
+                <a
+                  href="/RobertoVelo_CV.pdf"
+                  download="RobertoVelo_CV.pdf"
+                  className="inline-flex items-center justify-center px-6 py-3 border-2 border-accent text-accent hover:bg-accent/10 font-semibold rounded-lg transition-colors"
                 >
                   <Download className="w-4 h-4 mr-2" />
                   Descargar CV
-                </Button>
+                </a>
               </div>
 
               {/* Quick Stats */}
@@ -317,38 +318,6 @@ export default function Home() {
                   <p className="text-lg font-semibold text-foreground">España</p>
                 </div>
               </div>
-            </div>
-
-            {/* Contact Form */}
-            <div className="bg-gray-50 rounded-lg p-8 border border-gray-200">
-              <h3 className="text-2xl font-semibold text-foreground mb-6">Enviar mensaje</h3>
-              <form className="space-y-4">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <input
-                    type="text"
-                    placeholder="Tu nombre"
-                    className="px-4 py-3 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
-                  />
-                  <input
-                    type="email"
-                    placeholder="Tu email"
-                    className="px-4 py-3 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
-                  />
-                </div>
-                <input
-                  type="text"
-                  placeholder="Asunto"
-                  className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
-                />
-                <textarea
-                  placeholder="Mensaje"
-                  rows={5}
-                  className="w-full px-4 py-3 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-accent focus:ring-2 focus:ring-accent/20 resize-none"
-                ></textarea>
-                <Button className="w-full bg-accent hover:bg-accent/90 text-white font-semibold py-3">
-                  Enviar Mensaje
-                </Button>
-              </form>
             </div>
           </div>
         </div>
